@@ -1,1 +1,1 @@
-Welcome to the humecord wiki!
+# [Click here](https://github.com/humeman/humecord/tree/main/docs/) to visit the Humecord documentation.
