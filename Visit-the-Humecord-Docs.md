@@ -1,1 +1,0 @@
-# [Click here](https://github.com/humeman/humecord/tree/main/docs/) to view the Humecord documentation.
